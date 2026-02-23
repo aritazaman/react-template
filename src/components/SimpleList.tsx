@@ -1,5 +1,3 @@
-import React from 'react'
-
 export type Item = {
   id: number
   title: string
